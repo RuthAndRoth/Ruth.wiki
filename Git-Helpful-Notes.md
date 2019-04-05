@@ -4,7 +4,7 @@ For anyone who wants to learn more about git: http://rogerdudler.github.io/git-g
 
 I also highly recommend the graphical version, SourceTree for Windows and Mac users. https://www.sourcetreeapp.com/
 
-All of us should think about the Github Wiki section, too. Google+ is great for discussions, but important things get lost in it quickly.
+All of us should think about the Github Wiki section, too. 
 
 Some tips: If you need a blank folder to reserve a spot, add a file named ".keep" to it as Git will not save blank folders. If content is in the folder, the .keep can be deleted.
 
