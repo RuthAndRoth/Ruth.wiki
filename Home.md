@@ -10,7 +10,7 @@ Ruth 2.0 is a scratch-built, open-source, Opensim/Second Life compatible mesh av
 ![Ruth](https://github.com/RuthAndRoth/Ruth/raw/master/Photos/Ruth2.0-Snapshot_001.png)
 
 Help Needed
-This project is still under development. Please volunteer to help! Collaborators can help in many areas. These range from general advice on what is needed, bug chasing, weight painting, skins, mesh making, scripting, and so on. In world conferences are needed, too, to help spread the knowledge included in here into new products.
+This project is still under development. Please volunteer to help! Collaborators can help in many areas. These range from general advice on what is needed, bug chasing, weight painting, skins, mesh making, scripting, and so on. In world conferences are needed too, to help spread the knowledge included in here into new products.
 
 License
 Ruth 2.0 is AGPL listed, which means she must always be free and you must pass that freedom on to others. This does not prohibit you making and selling clothing, skins, accessories, hair and other parts for her.
