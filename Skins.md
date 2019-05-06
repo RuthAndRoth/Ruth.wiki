@@ -1,7 +1,7 @@
 There are many freely available skin textures that may be suitable for use with Ruth 2.0 and Roth 2.0. Please add links here if you find suitable open source resources...
 
 **Skins in RuthAndRoth GitHub**
-* [https://github.com/RuthAndRoth/Skins](https://github.com/github.com/RuthAndRoth/Skins)
+* [https://github.com/RuthAndRoth/Skins](https://github.com/RuthAndRoth/Skins)
 * [https://github.com/ingen-lab/Ruth/tree/master/Skins](https://github.com/ingen-lab/Ruth/tree/master/Skins)
 
 **Eloh Eliot "Starlight" Skins:**
