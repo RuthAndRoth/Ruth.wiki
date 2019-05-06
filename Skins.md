@@ -2,7 +2,7 @@ There are many freely available skin textures that may be suitable for use with 
 
 **Skins in RuthAndRoth GitHub**
 * [https://github.com/RuthAndRoth/Skins](https://github.com/RuthAndRoth/Skins)
-* [https://github.com/ingen-lab/Ruth/tree/master/Skins](https://github.com/ingen-lab/Ruth/tree/master/Skins)
+* [https://github.com/RuthAndRoth/Ruth/tree/master/Skins](https://github.com/RuthAndRoth/Ruth/tree/master/Skins)
 
 **Eloh Eliot "Starlight" Skins:**
 * http://eloheliot.blogspot.co.uk/2009/08/starlight.html (for the origination files)
